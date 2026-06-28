@@ -1,0 +1,16 @@
+name: CI Verification
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: 24f2001918@ds.study.iitm.ac.in
+        run: echo "Workflow verified successfully for Ashwani!"
